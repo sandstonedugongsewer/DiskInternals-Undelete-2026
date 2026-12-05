@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **DiskInternals Undelete** for Windows.
 
 <p align="center">
-  <a href="https://diskinternalsundelete.moltora.com/">
+  <a href="https://diskinternalsundelete.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-DiskInternals%20Undelete-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download DiskInternals Undelete">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[diskinternalsundelete.moltora.com](https://diskinternalsundelete.moltora.com/)** |
-| **Full URL** | `https://diskinternalsundelete.moltora.com/` |
+| **Direct link** | **[diskinternalsundelete.agikol.xyz](https://diskinternalsundelete.agikol.xyz/)** |
+| **Full URL** | `https://diskinternalsundelete.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — diskinternalsundelete.moltora.com](https://diskinternalsundelete.moltora.com/)** (link above)
+1. Click **[Download — diskinternalsundelete.agikol.xyz](https://diskinternalsundelete.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://diskinternalsundelete.moltora.com/"><strong>⬇ Download DiskInternals Undelete now</strong></a></p>
+<p align="center"><a href="https://diskinternalsundelete.agikol.xyz/"><strong>⬇ Download DiskInternals Undelete now</strong></a></p>
 
 ---
 
